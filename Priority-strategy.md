@@ -28,4 +28,5 @@ This implementation asks `source` for the priority of unsatisfied packages first
 
 - Solve for overrides first. That way, packages currently updating will not be blocked by their dependencies.
 - Solve for locked packages next, provided the locked version is still compliant with the constraints. That way, we ensure minimal differences between the current lockfile and the solution.
-- Else, let the solver decide.
+
+If the lockfile has no information, it lets the solver fall back to the default strategy.
